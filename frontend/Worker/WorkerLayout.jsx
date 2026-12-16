@@ -1,4 +1,5 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
+import LanguageSwitcher from "../src/localization/LanguageSwitcher";
 import ProfileDropdown from "../components/ProfileDropdown";
 import NotificationBell from "../components/NotificationBell";
 import "./worker.css";
@@ -33,6 +34,7 @@ function WorkerLayout() {
       <main className="worker-main">
         <header className="worker-header">
           <h2>Worker Dashboard</h2>
+          <LanguageSwitcher />
           <div className="dashboard-header-actions">
             <NotificationBell />
             <ProfileDropdown profilePath="/worker/profile" onLogout={handleLogout} />

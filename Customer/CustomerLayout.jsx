@@ -1,6 +1,7 @@
 
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
+import LanguageSwitcher from "../../localization/LanguageSwitcher";
 import "./customer.css";
 
 function CustomerLayout() {
@@ -65,6 +66,7 @@ function CustomerLayout() {
       <main className="customer-main">
         <header className="customer-header">
           <h2>Customer Dashboard</h2>
+          <LanguageSwitcher />
         </header>
 
         <section className="customer-content">

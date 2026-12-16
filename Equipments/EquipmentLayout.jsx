@@ -1,4 +1,5 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
+import LanguageSwitcher from "../../localization/LanguageSwitcher";
 import "./equipment.css";
 
 function EquipmentLayout() {
@@ -28,6 +29,7 @@ function EquipmentLayout() {
       <main className="equipment-main">
         <header className="equipment-header">
           <h2>Equipment Marketplace</h2>
+          <LanguageSwitcher />
         </header>
 
         <div className="equipment-content">

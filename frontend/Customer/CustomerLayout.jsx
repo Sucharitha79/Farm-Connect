@@ -1,6 +1,7 @@
 
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
+import LanguageSwitcher from "../src/localization/LanguageSwitcher";
 import ProfileDropdown from "../components/ProfileDropdown";
 import NotificationBell from "../components/NotificationBell";
 import "./customer.css";
@@ -68,6 +69,7 @@ function CustomerLayout() {
       <main className="customer-main">
         <header className="customer-header">
           <h2>Customer Dashboard</h2>
+          <LanguageSwitcher />
           <div className="dashboard-header-actions">
             <NotificationBell />
             <ProfileDropdown profilePath="/customer/profile" onLogout={handleLogout} />

@@ -1,8 +1,10 @@
 
+import { useEffect } from "react";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 
 // Common Components
 import Navbar from "../components/Navbar";
+import { syncLanguageOnDocument } from "./localization/syncLanguageOnDocument";
 
 // Main Pages
 import Home from "../pages/Home";
@@ -57,6 +59,7 @@ import ForgotPassword from "../ForgotPassword/ForgotPassword";
 
 function AppContent() {
   const location = useLocation();
+  useEffect(() => syncLanguageOnDocument(), []);
 
   return (
     <>

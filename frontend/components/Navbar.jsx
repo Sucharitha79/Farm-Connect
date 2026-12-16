@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import LanguageSwitcher from "../src/localization/LanguageSwitcher";
 
 
 function Navbar() {
@@ -18,8 +19,7 @@ function Navbar() {
       </div>
 
       <div className="nav-buttons">
-
-      
+        <LanguageSwitcher />
 
         <Link to="/login" className="btn-login">
           Login

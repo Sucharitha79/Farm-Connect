@@ -1,5 +1,6 @@
 
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
+import LanguageSwitcher from "../src/localization/LanguageSwitcher";
 import "./admin.css";
 
 function AdminLayout() {
@@ -40,6 +41,7 @@ function AdminLayout() {
         <header className="admin-header">
           <h2>Super Admin Panel</h2>
           <span>Administrator</span>
+          <LanguageSwitcher />
         </header>
 
         <section className="admin-content">

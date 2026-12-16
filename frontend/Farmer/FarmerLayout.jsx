@@ -1,5 +1,6 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
+import LanguageSwitcher from "../src/localization/LanguageSwitcher";
 import ProfileDropdown from "../components/ProfileDropdown";
 import NotificationBell from "../components/NotificationBell";
 import "./farmer.css";
@@ -72,6 +73,7 @@ function FarmerLayout() {
       <main className="farmer-main">
         <header className="farmer-header">
           <h2>Farmer Dashboard</h2>
+          <LanguageSwitcher />
           <div className="dashboard-header-actions">
             <NotificationBell />
             <ProfileDropdown profilePath="/farmer/profile" onLogout={handleLogout} />

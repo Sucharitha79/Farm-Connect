@@ -1,4 +1,5 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
+import LanguageSwitcher from "../../localization/LanguageSwitcher";
 import "./worker.css";
 
 function WorkerLayout() {
@@ -29,6 +30,7 @@ function WorkerLayout() {
       <main className="worker-main">
         <header className="worker-header">
           <h2>Worker Dashboard</h2>
+          <LanguageSwitcher />
         </header>
 
         <div className="worker-content">

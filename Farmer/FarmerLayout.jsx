@@ -1,5 +1,6 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
+import LanguageSwitcher from "../../localization/LanguageSwitcher";
 import "./farmer.css";
 
 function FarmerLayout() {
@@ -61,6 +62,7 @@ function FarmerLayout() {
       <main className="farmer-main">
         <header className="farmer-header">
           <h2>Farmer Dashboard</h2>
+          <LanguageSwitcher />
         </header>
 
         <section className="farmer-content">
