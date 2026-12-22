@@ -7,6 +7,25 @@ Currently, two official plugins are available:
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
+## Backend environment
+
+The API reads its configuration from `backend/.env`. Before starting it, replace
+the `MONGODB_URI` placeholder with your MongoDB connection string. A local
+`backend/.env` is ignored by Git; for a fresh checkout, copy
+`backend/.env.example` to `backend/.env`. Keep real credentials out of the
+example file and source control.
+
+### Production deployment
+
+Use `backend/.env.production.example` as the deployment checklist, but add its
+values to your hosting provider's backend environment-variable settings rather
+than committing a production `.env` file. Set `NODE_ENV=production`, use a
+private MongoDB connection string, generate a unique random `JWT_SECRET`, and
+set `CORS_ORIGIN` to your deployed frontend URL(s). Configure all three
+Cloudinary values because production uploads require Cloudinary. Configure SMTP
+if registration or password-reset email codes should be sent. `PORT` is
+normally provided by the hosting platform.
+
 ## React Compiler
 
 The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
