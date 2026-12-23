@@ -20,7 +20,7 @@ export const config = {
     .filter(Boolean),
   jwtSecret,
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '1d',
-  corsOrigin: process.env.CORS_ORIGIN || 'http://localhost:5173,http://127.0.0.1:5173',
+  corsOrigin: process.env.CORS_ORIGIN || 'https://farm-connect-3kvb.onrender.com,http://localhost:5173,http://127.0.0.1:5173',
   smtpHost: process.env.SMTP_HOST || 'smtp.gmail.com',
   smtpPort: Number(process.env.SMTP_PORT) || 587,
   smtpSecure: process.env.SMTP_SECURE === 'true',
